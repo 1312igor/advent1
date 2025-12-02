@@ -4,7 +4,7 @@ import org.junit.jupiter.api.Test;
 
 public class LiczbaTest {
     @Test
-    public void zwrociPierwszaCyfreZLewej1() {
+    public void zwrociPierwszaCyfreZLewej1(){
         Liczba liczba = new Liczba("1abc2");
 
         int cyfraDziesiatek = liczba.cyfraDziesiatek();
@@ -18,6 +18,8 @@ public class LiczbaTest {
 
         int cyfraDziesiatek = liczba.cyfraDziesiatek();
 
-        Assertions.assertEquals(1, cyfraDziesiatek);
+        Assertions.assertEquals(3, cyfraDziesiatek);
     }
+
+    
 }
