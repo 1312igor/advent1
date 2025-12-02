@@ -21,5 +21,23 @@ public class LiczbaTest {
         Assertions.assertEquals(3, cyfraDziesiatek);
     }
 
-    
+    @Test
+    public void zwrociPierwszaCyfreZLewej3() {
+        Liczba liczba = new Liczba("a1b2c3d4e5f");
+
+        int cyfraDziesiatek = liczba.cyfraDziesiatek();
+
+        Assertions.assertEquals(1, cyfraDziesiatek);
+    }
+
+    @Test
+    public void zwrociPierwszaCyfreZLewej4() {
+        Liczba liczba = new Liczba("treb7uchet");
+
+        int cyfraDziesiatek = liczba.cyfraDziesiatek();
+
+        Assertions.assertEquals(7, cyfraDziesiatek);
+    }
+
+
 }
